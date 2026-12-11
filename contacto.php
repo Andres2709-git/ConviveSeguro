@@ -153,7 +153,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                             Tu nombre <span class="optional-tag">(opcional)</span>
                         </label>
                         <input type="text" id="nombre_participante" name="nombre_participante" maxlength="100"
-                            value="<?= e(is_string($formValues['nombre_participante'] ?? '') ? $formValues['nombre_participante'] : '') ?>"
+                            value="<?= e(is_string($formValues['nombre_participante'] ?? null) ? $formValues['nombre_participante'] : '') ?>"
                             placeholder="Puedes dejarlo vacío para responder anónimamente">
                     </div>
 
@@ -162,7 +162,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                             Correo electrónico <span class="optional-tag">(opcional)</span>
                         </label>
                         <input type="email" id="correo_contacto" name="correo_contacto" maxlength="120"
-                            value="<?= e(is_string($formValues['correo_contacto'] ?? '') ? $formValues['correo_contacto'] : '') ?>"
+                            value="<?= e(is_string($formValues['correo_contacto'] ?? null) ? $formValues['correo_contacto'] : '') ?>"
                             placeholder="ejemplo@correo.com">
                     </div>
 
@@ -171,7 +171,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                             Edad <span class="optional-tag">(opcional)</span>
                         </label>
                         <input type="number" id="edad" name="edad" min="10" max="99" step="1"
-                            value="<?= e(is_string($formValues['edad'] ?? '') ? $formValues['edad'] : '') ?>"
+                            value="<?= e(is_string($formValues['edad'] ?? null) ? $formValues['edad'] : '') ?>"
                             placeholder="Ej. 16">
                     </div>
                 </div>
@@ -222,7 +222,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                         20. ¿Qué propondrías para prevenir el bullying en tu escuela? <span class="optional-tag">(opcional)</span>
                     </label>
                     <textarea id="propuesta" name="propuesta" rows="4" maxlength="500"
-                        placeholder="Escribe tu propuesta o sugerencia aquí (máximo 500 caracteres)..."><?= e(is_string($formValues['propuesta'] ?? '') ? $formValues['propuesta'] : '') ?></textarea>
+                        placeholder="Escribe tu propuesta o sugerencia aquí (máximo 500 caracteres)..."><?= e(is_string($formValues['propuesta'] ?? null) ? $formValues['propuesta'] : '') ?></textarea>
                 </div>
 
                 <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">

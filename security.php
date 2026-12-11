@@ -22,7 +22,8 @@ function start_secure_session(): void {
 
     $isHttps = (
         (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ||
-        (int)($_SERVER['SERVER_PORT'] ?? 80) === 443
+        (int)($_SERVER['SERVER_PORT'] ?? 80) === 443 ||
+        strtolower((string)($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')) === 'https'
     );
 
     ini_set('session.use_strict_mode', '1');
