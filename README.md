@@ -15,9 +15,8 @@
   * **Luis Kalani Cervantes** — Rol: Desarrollador ayudante de backend
 * **Grupo y Turno:** 5° Semestre — Grupo 5sF
 * **Profesor(a):** Dunia Luna Martínez
-* **Enlace al Repositorio en GitHub:** https://github.com/Andres2709-git/mi_proyecto_web
-* **Enlace al Sitio Web Publicado:** `[Insertar enlace de tu sitio en InfinityFree]`
-
+* **Enlace al Repositorio en GitHub:** https://github.com/Andres2709-git/ConviveSeguro
+* **Enlace al Sitio Web Publicado:** https://noalbullying.free.je
 ---
 
 ## 🎯 2. Descripción General y Propósito del Sitio
